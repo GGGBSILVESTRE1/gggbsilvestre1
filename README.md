@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+My name is Guilherme, Data Science student at USP, interested about Python, machine learning, and applying data to real-world problems in AI, visualization, and predictive modeling
+
 <!--
 **GGGBSILVESTRE1/gggbsilvestre1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
